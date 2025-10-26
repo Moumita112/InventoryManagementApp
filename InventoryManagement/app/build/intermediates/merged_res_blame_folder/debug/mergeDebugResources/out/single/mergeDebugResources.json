@@ -1,0 +1,250 @@
+[
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/raw_splash_icon.json.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/raw/splash_icon.json"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_search_bar_design.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/search_bar_design.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_loan.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/loan.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_products_list_recycler_view.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/products_list_recycler_view.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_three_dots.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/three_dots.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_product_list.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_product_list.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_rupali_logo.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/rupali_logo.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_stock.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_stock.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_customer_selected_items_recyclerv.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/customer_selected_items_recyclerv.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/xml_backup_rules.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.inventorymanagement.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "com.example.inventorymanagement.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_updata_product_list.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/updata_product_list.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_device_list.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/device_list.xml"
+    },
+    {
+        "merged": "com.example.inventorymanagement.app-debug-34:/drawable_checklist.png.flat",
+        "source": "com.example.inventorymanagement.app-main-36:/drawable/checklist.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_sales_recycler_view.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/sales_recycler_view.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_empty_folder.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/empty_folder.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/menu_edit_delete.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/menu/edit_delete.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_date_tab_layout_design.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/date_tab_layout_design.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_accounting.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/accounting.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_button_shape.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/button_shape.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_purchased_item_dialog.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/purchased_item_dialog.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_transaction_history.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/transaction_history.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_banner.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/banner.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_toolbar_design.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/toolbar_design.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_background_design.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/background_design.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_category_recycler_view.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/category_recycler_view.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_add_product.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/add_product.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_arrow_right.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/arrow_right.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_rupali.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/rupali.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_add.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/add.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_item_purchased.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_item_purchased.xml"
+    },
+    {
+        "merged": "com.example.inventorymanagement.app-debug-34:/layout_activity_splash.xml.flat",
+        "source": "com.example.inventorymanagement.app-main-36:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_sales.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_sales.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_round_shape.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/round_shape.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_box_shape.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/box_shape.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/menu_scan_device.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/menu/scan_device.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_purchased_item_list_recycler.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/purchased_item_list_recycler.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_salary.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/salary.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_splash.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_fragment_add_purchased_item.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/fragment_add_purchased_item.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_thanks.jpg.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/thanks.jpg"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_drop_down_selected_product.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/drop_down_selected_product.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/drawable_portfolio.png.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/drawable/portfolio.png"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_main.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_device_name.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/device_name.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_activity_memo.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/activity_memo.xml"
+    },
+    {
+        "merged": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-debug-34:/layout_stock_product_list_view.xml.flat",
+        "source": "/Users/olisheikh/.gradle/daemon/8.7/com.example.inventorymanagement.app-main-36:/layout/stock_product_list_view.xml"
+    }
+]

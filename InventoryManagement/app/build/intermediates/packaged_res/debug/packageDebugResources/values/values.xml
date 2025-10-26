@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="bodyColor">#9DD0F8</color>
+    <color name="boxColor">#CFE7F8</color>
+    <color name="buttonColor">#E9F38A</color>
+    <color name="hintColor">#746C6C</color>
+    <color name="invoiceColor">#C7D4DA</color>
+    <color name="invoiceTab">#9FCEF3</color>
+    <color name="tabColor">#03A9F4</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">InventoryManagement</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="salesTab">Sales</string>
+    <string name="splash_screen_description">This is a splash view description</string>
+    <string name="tempDate">27 May, 2024</string>
+    <style name="AppTheme.FullScreen" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowActionBarOverlay">false</item>
+    </style>
+    <style name="Base.Theme.InventoryManagement" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.InventoryManagement" parent="Base.Theme.InventoryManagement"/>
+</resources>
